@@ -1,0 +1,14 @@
+C:\Users\Анастасия\Desktop\proga\4_semestr\oop\laba1_3\bin\Debug\net8.0\laba1_3.exe
+C:\Users\Анастасия\Desktop\proga\4_semestr\oop\laba1_3\bin\Debug\net8.0\laba1_3.deps.json
+C:\Users\Анастасия\Desktop\proga\4_semestr\oop\laba1_3\bin\Debug\net8.0\laba1_3.runtimeconfig.json
+C:\Users\Анастасия\Desktop\proga\4_semestr\oop\laba1_3\bin\Debug\net8.0\laba1_3.dll
+C:\Users\Анастасия\Desktop\proga\4_semestr\oop\laba1_3\bin\Debug\net8.0\laba1_3.pdb
+C:\Users\Анастасия\Desktop\proga\4_semestr\oop\laba1_3\obj\Debug\net8.0\laba1_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Анастасия\Desktop\proga\4_semestr\oop\laba1_3\obj\Debug\net8.0\laba1_3.AssemblyInfoInputs.cache
+C:\Users\Анастасия\Desktop\proga\4_semestr\oop\laba1_3\obj\Debug\net8.0\laba1_3.AssemblyInfo.cs
+C:\Users\Анастасия\Desktop\proga\4_semestr\oop\laba1_3\obj\Debug\net8.0\laba1_3.csproj.CoreCompileInputs.cache
+C:\Users\Анастасия\Desktop\proga\4_semestr\oop\laba1_3\obj\Debug\net8.0\laba1_3.dll
+C:\Users\Анастасия\Desktop\proga\4_semestr\oop\laba1_3\obj\Debug\net8.0\refint\laba1_3.dll
+C:\Users\Анастасия\Desktop\proga\4_semestr\oop\laba1_3\obj\Debug\net8.0\laba1_3.pdb
+C:\Users\Анастасия\Desktop\proga\4_semestr\oop\laba1_3\obj\Debug\net8.0\laba1_3.genruntimeconfig.cache
+C:\Users\Анастасия\Desktop\proga\4_semestr\oop\laba1_3\obj\Debug\net8.0\ref\laba1_3.dll
